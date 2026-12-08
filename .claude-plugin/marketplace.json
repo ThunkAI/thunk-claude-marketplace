@@ -1,0 +1,15 @@
+{
+  "name": "thunk-claude-marketplace",
+  "owner": {
+    "name": "Thunk.AI",
+    "url": "https://thunk.ai"
+  },
+  "description": "Build, test and analyze Thunk.AI thunks from Claude: the thunk-ai plugin, with the Thunk.AI FDA MCP and the thunk-guide skill.",
+  "plugins": [
+    {
+      "name": "thunk-ai",
+      "source": "./plugins/thunk-ai",
+      "description": "Build, test and analyze Thunk.AI thunks (AI workflow automations) from Claude: the Thunk.AI FDA tools and the thunk-guide skill."
+    }
+  ]
+}
