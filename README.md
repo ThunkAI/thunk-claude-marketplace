@@ -3,7 +3,7 @@
 Build, test and analyze [Thunk.AI](https://thunk.ai) thunks (AI workflow automations) from
 Claude. This repository is the `thunk-claude-marketplace` marketplace, with one plugin, `thunk-ai`: the
 Thunk.AI FDA MCP (`https://postern.thunk.ai/api/builder/mcp`), the thunk-guide skill and the
-other Thunk.AI skills, and a Thunk.AI pane in Claude Code. It is the plugin listed in Claude's
+other Thunk.AI skills, and `/thunk` commands in Claude Code. It is the plugin listed in Claude's
 plugin directory.
 
 ## Claude Code
