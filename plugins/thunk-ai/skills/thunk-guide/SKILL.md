@@ -36,22 +36,22 @@ Contents (line numbers in this file):
   - Offer numbered choices when you stop: lines 359-372
   - Rules: lines 373-401
   - Before finishing: lines 402-478
-- Build or change a thunk: lines 479-1618
-  - Keep the user in the loop while you build: lines 481-744
-  - Build order: lines 745-1348
-  - Read the design again before you edit: lines 1349-1374
-  - See what changed, and undo a change: lines 1375-1449
-  - Write readable directions and code: lines 1450-1618
-- Explain a thunk: lines 1619-1683
-- Troubleshoot or analyze a thunk: lines 1684-1695
-- Help articles for each task: lines 1696-1824
-  - Start here (first thunk in a session): lines 1698-1711
-  - Design the workflow: lines 1712-1726
-  - Write step AI instructions: lines 1727-1757
-  - Tools, connections and content: lines 1758-1775
-  - Kinds of thunk and how they are reached: lines 1776-1787
-  - Run and test: lines 1788-1806
-  - Diagnose a run: lines 1807-1824
+- Build or change a thunk: lines 479-1634
+  - Keep the user in the loop while you build: lines 481-760
+  - Build order: lines 761-1364
+  - Read the design again before you edit: lines 1365-1390
+  - See what changed, and undo a change: lines 1391-1465
+  - Write readable directions and code: lines 1466-1634
+- Explain a thunk: lines 1635-1699
+- Troubleshoot or analyze a thunk: lines 1700-1711
+- Help articles for each task: lines 1712-1840
+  - Start here (first thunk in a session): lines 1714-1727
+  - Design the workflow: lines 1728-1742
+  - Write step AI instructions: lines 1743-1773
+  - Tools, connections and content: lines 1774-1791
+  - Kinds of thunk and how they are reached: lines 1792-1803
+  - Run and test: lines 1804-1822
+  - Diagnose a run: lines 1823-1840
 <!-- end of contents list -->
 
 This skill is for working on Thunk.AI thunks through the **Thunk.AI FDA MCP**. It covers a
@@ -499,6 +499,22 @@ Thunk.AI, explain it in a few words.
    make, what you'll test it on, and roughly how long it will take ("about 5
    minutes"). Keep the task list in step with the work: mark each item done
    as you finish it, so the list moves at least every couple of minutes.
+
+   **Before a build of several thunks, show the design and ask once.** The
+   plan is then a short design the user can check against how they work, in
+   plain words and with no Thunk.AI terms they don't know:
+   - each kind of message or request that comes in, and what happens to it
+     from start to finish, a no, a cancellation or a failure included
+   - what is looked up and what is recorded
+   - who approves what and when, who is told, and what is left to a person
+   - each choice you made because the user hadn't said, as a numbered
+     question with the answer you'll build unless they say otherwise
+
+   End with one question: "Shall I build this?" Wait for the answer, correct
+   what they object to, then build it all without asking again. If they said
+   to build without asking, show the design and carry on in the same turn.
+   If the design changes while you build, say what changed in your final
+   message. A build of one thunk needs only the plan of two or three lines.
 3. **Build only the rules the user gave you.** When the user states how
    cases are decided, the steps, AI tools and code tools carry those rules
    and no others. Don't add a rule of your own, such as "hold it when the
